@@ -1,0 +1,1 @@
+// Witch sprite color data

@@ -1,0 +1,1 @@
+// Knight sprite color data
